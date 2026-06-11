@@ -1,0 +1,2 @@
+# minikube
+kubernetes_test
